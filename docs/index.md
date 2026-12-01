@@ -21,7 +21,7 @@ The Summit brings these opportunities together through **two interconnected goal
 
 Whether you are interested in shaping an emerging field, expanding your technical expertise, or translating science into real-world solutions, the Summit offers opportunities to learn, collaborate, and innovate.
 
-<img src="assets/esiil_content/ESIIL summit May 2026-Lauren-Lipuma-104.jpg" width="300">    <img src="assets/esiil_content/board.jpg" width="250">    <img src="assets/esiil_content/handraised.jpg" width="250">    <img src="assets/esiil_content/group.jpg" width="250">
+<img src="assets/esiil_content/ESIIL summit May 2026-Lauren-Lipuma-104.jpg" width="300">    <img src="assets/esiil_content/board.jpg" width="300">    <img src="assets/esiil_content/handraised.jpg" width="250">    <img src="assets/esiil_content/group.jpg" width="250">
 
 ## Summit Features
 
@@ -55,7 +55,8 @@ What past attendees had to say:
 - “A highlight of the Summit was the general atmosphere and community. There’s palpable excitement. The unconference format is different from a typical conference, so people don’t always know what to expect—but that’s part of what makes it so engaging.”
 - “I see solutions that I did not see before the Summit. I see possibilities for collabs I probably would not have encountered without the Summit."
 
-![mentimeter](assets/esiil_content/Summit2026wordcloudnew.png)
+<img src="assets/esiil_content/group.jpg" width="300">    <img src="assets/esiil_content/Esther.jpg" width="300">
+
 
 ## Training Opportunities
 To prepare for the theme and goals of the Summit, all attendees will be invited to virtual training and networking opportunities prior to the event. Details about our key themes and pre-event training events can be found on our ["Pre-Summit Trainings" page](https://cu-esiil.github.io/Innovation-Summit-2027/virtual-meetings/) 🔝. 
