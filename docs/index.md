@@ -14,8 +14,9 @@ EarthTech harnesses big data for actionable synthesis science by building new en
 
 Realizing this potential requires collaboration across sectors, a workforce equipped to use emerging technologies, and new pathways for translating scientific discoveries into practical tools and solutions.
 
-**Shape the Field. Build Your Skills. Drive Impact.**
+## Shape the Field. Build Your Skills. Drive Impact.
 The Summit brings these opportunities together through **two interconnected goals**:
+
 - Advance and shape the field of EarthTech by defining the space between open science and new environmental data-inspired products, tools, and platforms with commercial applications.
 - Learn how to bring cutting-edge approaches (e.g., data synthesis and AI-driven applications) for impactful environmental data science into your research, classrooms, and organizations.
 
