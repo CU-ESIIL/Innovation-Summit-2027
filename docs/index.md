@@ -1,40 +1,25 @@
 ![header](assets/esiil_content/2027header_new.png)
 
 
-    🗓️ May 12-14, 2027
+    🗓️ May 5-7, 2027
 
     📍 University of Colorado Boulder 
 
-    Remember to bring your computer to the Summit!
-
 
 # Welcome to the 2027 ESIIL Innovation Summit
-## AI for Sustainability: Translating Environmental Data into Decisions
-The 2027 [ESIIL](https://esiil.org/) Innovation Summit will focus on **AI for sustainability**, bringing together teams across academic, federal, industry, and non-profit partners to leverage AI and other analytical approaches to generate new discoveries and insights that will help us better steward our nation’s natural heritage. 
+## EarthTech to Accelerate Innovation and Build Capacity around Environmental Data
+Join us for the 2027 [ESIIL](https://esiil.org/) Innovation Summit, a three-day gathering of scientists, educators, technologists, and innovators working to shape the future of environmental data science and advance the emerging field of 'EarthTech.'
 
-We will focus on [**sustainability**](https://www.un.org/en/academic-impact/sustainability), defined by the United Nations as **meeting the needs of the present without compromising the ability of future generations to benefit from and maintain healthy ecosystems over time**. Further, sustainability balances economic development, social fairness, and environmental protection. 
+EarthTech harnesses big data for actionable synthesis science by building new environmental data-inspired tools, platforms, and commercial applications. Every day we are generating more data about our living planet, from species to ecosystems, across scales of observation from field-based inventories to drone-based imagery to satellite detections. EarthTech drives sustainable use of our natural resources, more efficient agriculture, natural hazard risk management, and many other applications. EarthTech focuses on how we can scale technologies across life’s levels of organization, from genes to entire biomes, to create greater resilience. EarthTech requires collaboration across sectors, including academic, industry, non-profit, and government partners, and aims to help us better understand and manage our planet. 
 
-**A key Summit ❓ will be:** _How can we leverage the environmental data and AI revolutions to make decisions over the next 10 years that set our nation’s species, ecosystems, and     environmental livelihoods on a course towards a thriving future?_
+Realizing this potential requires collaboration across sectors, a workforce equipped to use emerging technologies, and new pathways for translating scientific discoveries into practical tools and solutions.
 
-On a daily basis we are generating increasingly more data about our living planet, from species to ecosystems, across scales of observation from gene sequencing to drone-based imagery and satellite detections. We need ‘all hands on deck’ to benefit from ideas that come from across sectors, geographies, worldviews, and disciplines to **generate solutions** that span from management scenarios to environmental technologies. Including a spectrum of ideas and voices will **ensure scientific innovations matter and translate across local to national scales**. 
+**Shape the Field. Build Your Skills. Drive Impact.**
+The Summit brings these opportunities together through **two interconnected goals**:
+- Advance and shape the field of EarthTech by defining the space between open science and new environmental data-inspired products, tools, and platforms with commercial applications.
+- Learn how to bring cutting-edge approaches (e.g., data synthesis and AI-driven applications) for impactful environmental data science into your research, classrooms, and organizations.
 
-Summit attendees will learn about AI and data methodologies that are available to tackle environmental challenges and how to apply them in their own research and communities. Teams will converge around AI-ready data sets and AI tools.
-
-**[Key focus areas](https://cu-esiil.github.io/Innovation-Summit-2027/virtual-meetings/) include:**
-
-- Co-producing digital twins for environmental futures
-- Building Earth embeddings
-- AI and causal inference
-- Identifying best practices for using large language models in environmental data science.
-
-**Other potential areas include:** emergent combined AI and statistical approaches that enable interpretation of environmental mechanisms, responsible use of AI in environmental data science, and how AI is a challenge and opportunity to advance environmental data sovereignty. 
-
-## Goals
-
-- **Inspire** novel AI approaches that unlock the potential of environmental data
-- **Grow** AI and data skills capabilities in the next-generation workforce
-- **Build** transdisciplinary collaborations and emergent teams across sectors to facilitate data-driven co-development
-- Learn, workshop, and create **best practices** in environmental data science and the responsible use of AI
+Whether you are interested in shaping an emerging field, expanding your technical expertise, or translating science into real-world solutions, the Summit offers opportunities to learn, collaborate, and innovate.
 
 <img src="assets/esiil_content/dino.png" width="250">    <img src="assets/esiil_content/group.png" width="250">    <img src="assets/esiil_content/smile.png" width="250">
 
@@ -63,19 +48,20 @@ The Summit will take the form of an **‘unconference’**, a flexible and inter
 
 What past attendees had to say:
 
+- "ESIIL uniquely brings transdisciplinary individuals together to include more humanity and social sciences into environmental data science, which I think is really important in a field which is easy to focus on just the ecology and computer science."
 - “The ESIIL Innovation Summit brings together people… to gain hands-on experience developing innovative science questions, big data tools, and working in a collaborative team.”
 - "I had a fantastic time at the summit making new connections and learning new environmental data science techniques and research topics that has only increased my passion for EDS and interest in participating in an ESIIL working group. The inclusive environment that ESIIL and the Divergent Science team created played a big part in that. Thank you and I’m so grateful for being a part of this summit!”
 - “Get ready to work hard and to grow. You’ll meet a lot of great people from diverse backgrounds.”
 - “A highlight of the Summit was the general atmosphere and community. There’s palpable excitement. The unconference format is different from a typical conference, so people don’t always know what to expect—but that’s part of what makes it so engaging.”
 - “I see solutions that I did not see before the Summit. I see possibilities for collabs I probably would not have encountered without the Summit."
 
-![mentimeter](assets/esiil_content/Summit2027wordcloudnew.png)
+![mentimeter](assets/esiil_content/Summit2026wordcloudnew.png)
 
 ## Training Opportunities
 To prepare for the theme and goals of the Summit, all attendees will be invited to virtual training and networking opportunities prior to the event. Details about our key themes and pre-event training events can be found on our ["Pre-Summit Trainings" page](https://cu-esiil.github.io/Innovation-Summit-2027/virtual-meetings/) 🔝. 
 
 ## Event Slack
-Join our 2027 Summit Slack to connect with other attendees and receive important event announcements. Click [here](https://join.slack.com/t/2027esiilsummit/shared_invite/zt-3v9fti64m-cj_iaQaFAypojX8Xn7zZjA) to join. 
+Attendees will be invited to join our 2027 Summit Slack to connect with other attendees and receive important event announcements.
 
 ## Venue Information
 The Innovation Summit will be held at the University of Colorado Boulder East Campus [SEEC Building](https://seec.colorado.edu/home), **C120 Auditorium**. 
