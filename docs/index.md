@@ -41,7 +41,7 @@ Whether you are interested in shaping an emerging field, expanding your technica
 </div>
 
 ## Data Library
-[View the 2027 Innovation Summit Data Library](https://cu-esiil.github.io/data-library/innovation-summit-2027/)
+[View the 2026 Innovation Summit Data Library](https://cu-esiil.github.io/data-library/innovation-summit-2026/))
 
 ## What to Expect at the Summit
 The Summit will take the form of an **‘unconference’**, a flexible and interactive event designed to foster **collaboration and innovation**. Attendees are encouraged to participate in discussions, workgroups, and brainstorming sessions centered around the themes that interest them most. The format encourages **co-creation** of solutions, with ample opportunities for spontaneous interactions and cross-disciplinary teamwork.
