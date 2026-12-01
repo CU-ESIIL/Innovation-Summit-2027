@@ -15,10 +15,11 @@ EarthTech harnesses big data for actionable synthesis science by building new en
 Realizing this potential requires collaboration across sectors, a workforce equipped to use emerging technologies, and new pathways for translating scientific discoveries into practical tools and solutions.
 
 ## Shape the Field. Build Your Skills. Drive Impact.
+
 The Summit brings these opportunities together through **two interconnected goals**:
 
-- Advance and shape the field of EarthTech by defining the space between open science and new environmental data-inspired products, tools, and platforms with commercial applications.
-- Learn how to bring cutting-edge approaches (e.g., data synthesis and AI-driven applications) for impactful environmental data science into your research, classrooms, and organizations.
+-    Advance and shape the field of EarthTech by defining the space between open science and new environmental data-inspired products, tools, and platforms with commercial applications.
+-    Learn how to bring cutting-edge approaches (e.g., data synthesis and AI-driven applications) for impactful environmental data science into your research, classrooms, and organizations.
 
 Whether you are interested in shaping an emerging field, expanding your technical expertise, or translating science into real-world solutions, the Summit offers opportunities to learn, collaborate, and innovate.
 
@@ -41,8 +42,6 @@ Whether you are interested in shaping an emerging field, expanding your technica
     Deepen your understanding of team science, ethical practice, and leadership in environmental data science.
 </div>
 
-## Data Library
-[View the 2026 Innovation Summit Data Library](https://cu-esiil.github.io/data-library/innovation-summit-2026/))
 
 ## What to Expect at the Summit
 The Summit will take the form of an **‘unconference’**, a flexible and interactive event designed to foster **collaboration and innovation**. Attendees are encouraged to participate in discussions, workgroups, and brainstorming sessions centered around the themes that interest them most. The format encourages **co-creation** of solutions, with ample opportunities for spontaneous interactions and cross-disciplinary teamwork.
@@ -104,18 +103,18 @@ Instructions:
 User will navigate to their Wi-Fi settings and select "CU Guest" from the options.
 When the login page opens, enter the credentials provided at the event.
 
-Username: esiil-summit
-Password: Innovation2027!
+Username: 
+Password: 
 
 If you encounter difficulty accessing the Internet, call 303-735-HELP (4357) or email help@colorado.edu for assistance during their business hours. Check firewalls or security settings on your computer that could possibly complicate accessing the campus Wi-Fi system before you arrive.
 
 ## Hotels
-We have a negotiated rate at a nearby hotel. Please book by **April 10, 2027** to receive this negotiated rate. 
+We have a negotiated rate at a nearby hotel. Please book by (coming soon) to receive this negotiated rate. 
 
 ### [Homewood Suites](https://www.hilton.com/en/hotels/boucohw-homewood-suites-boulder/)
 * Address:4950 Baseline Rd., Boulder, Colorado, 80303
 * $173/night
-* Booking link [HERE](https://www.hilton.com/en/book/reservation/deeplink/?ctyhocn=BOUCOHW&groupCode=CHWIPO&arrivaldate=2027-05-11&departuredate=2027-05-15&cid=OM,WW,HILTONLINK,EN,DirectLink&fromId=HILTONLINKDIRECT)
+* Booking link - Coming soon
 
 In addition, CU Boulder has set negotiated rates with hotels all around Boulder and the surrounding area, which should provide some different options depending on your budget. When booking with one of these hotels [(instructions on the site)](https://www.cu.edu/preferred-hotel-program-local/preferred-hotel-program-local-ucb), note that you need to mention “The University of Colorado special rate” and that you will be staying for a university-sponsored event. 
 
