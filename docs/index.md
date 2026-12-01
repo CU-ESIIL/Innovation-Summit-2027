@@ -21,7 +21,7 @@ The Summit brings these opportunities together through **two interconnected goal
 
 Whether you are interested in shaping an emerging field, expanding your technical expertise, or translating science into real-world solutions, the Summit offers opportunities to learn, collaborate, and innovate.
 
-<img src="assets/esiil_content/dino.png" width="250">    <img src="assets/esiil_content/group.png" width="250">    <img src="assets/esiil_content/smile.png" width="250">
+<img src="assets/esiil_content/ESIIL summit May 2026-Lauren-Lipuma-104.jpg" width="250">    <img src="assets/esiil_content/group.png" width="250">    <img src="assets/esiil_content/smile.png" width="250">
 
 ## Summit Features
 
