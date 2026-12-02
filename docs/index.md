@@ -23,11 +23,14 @@ The 2027 Summit brings together expertise across disciplines, sectors, and caree
 
 Through hands-on training, collaborative learning, and cross-sector engagement, participants will have opportunities to:
 
-**Skills:** Expand your environmental data science toolkit. Build expertise in cutting-edge approaches, including AI, data synthesis, and emerging computational technologies. Gain practical experience with tools and methods you can bring back to your research, classrooms, and organizations.
+<div class="grid cards" markdown>
 
-**Science:** Accelerate discovery through collaboration. Connect with experts across disciplines and sectors, explore innovative research approaches, and harness the growing wealth of environmental data to better understand our planet.
+-   :material-database:{ .feature-ico } **Skills:** Expand your environmental data science toolkit. Build expertise in cutting-edge approaches, including AI, data synthesis, and emerging computational technologies. Gain practical experience with tools and methods you can bring back to your research, classrooms, and organizations.
 
-**Solutions:** Translate knowledge into action. Explore how environmental data science can inform decision-making and inspire the development of new tools, platforms, products, and applications that address environmental challenges. Help shape emerging opportunities in EarthTech—the intersection of environmental data, scientific discovery, and technological innovation.
+-   :material-database:{ .feature-ico } **Science:** Accelerate discovery through collaboration. Connect with experts across disciplines and sectors, explore innovative research approaches, and harness the growing wealth of environmental data to better understand our planet.
+
+-   :material-database:{ .feature-ico } **Solutions:** Translate knowledge into action. Explore how environmental data science can inform decision-making and inspire the development of new tools, platforms, products, and applications that address environmental challenges. Help shape emerging opportunities in EarthTech—the intersection of environmental data, scientific discovery, and technological innovation.
+</div>
 
 Whether you are looking to expand your technical skills, transform your teaching, advance your research, or translate scientific discoveries into practical solutions, the Summit offers opportunities to pursue your interests while learning from a broad community of experts.
 
