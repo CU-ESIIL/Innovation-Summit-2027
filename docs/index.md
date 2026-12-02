@@ -7,21 +7,101 @@
 
 
 # Welcome to the 2027 ESIIL Innovation Summit
-## EarthTech to Accelerate Innovation and Build Capacity around Environmental Data
+## Innovating for Earth: Skills, Science, and Solutions
+
+How can we harness the power of environmental data and emerging technologies to accelerate scientific discovery, transform education, and develop solutions for a more resilient planet?
+
+Join us for the 2027 [ESIIL](esiil.org) Innovation Summit, a three-day gathering of scientists, educators, technologists, and innovators eager to build their environmental data science skills, explore cutting-edge technologies, and collaborate on pressing environmental challenges.
+
+Every day, we generate more data about our living planet, from genes to entire biomes, through field-based inventories, drone-based imagery, satellite observations, and more. Advances in AI, data synthesis, and computational technologies are creating exciting opportunities to transform how we understand and manage our planet. Realizing this potential requires a community equipped with the knowledge, technical skills, and collaborative approaches to turn environmental data into actionable knowledge.
+
+The 2027 Summit brings together expertise across disciplines, sectors, and career stages to explore new frontiers in environmental data science, empower a technology-ready workforce, and bridge the gap between scientific discovery and real-world applications.
+
+## Skills, Science, and Solutions
+
+Through hands-on training, collaborative learning, and cross-sector engagement, participants will have opportunities to:
+
+**Skills:** Expand your environmental data science toolkit. Build expertise in cutting-edge approaches, including AI, data synthesis, and emerging computational technologies. Gain practical experience with tools and methods you can bring back to your research, classrooms, and organizations.
+
+**Science:** Accelerate discovery through collaboration. Connect with experts across disciplines and sectors, explore innovative research approaches, and harness the growing wealth of environmental data to better understand our planet.
+
+**Solutions:** Translate knowledge into action. Explore how environmental data science can inform decision-making and inspire the development of new tools, platforms, products, and applications that address environmental challenges. Help shape emerging opportunities in EarthTech—the intersection of environmental data, scientific discovery, and technological innovation.
+
+Whether you are looking to expand your technical skills, transform your teaching, advance your research, or translate scientific discoveries into practical solutions, the Summit offers opportunities to pursue your interests while learning from a broad community of experts.
+
+## Build Your Environmental Data Science Skills
+
+Leverage ESIIL’s expertise in environmental data science, team science, and cyberinfrastructure through hands-on training and collaborative learning. Training opportunities will be shaped by the interests, needs, and learning goals of registered participants and may include:
+
+- Leveraging large language models (LLMs) for environmental science applications
+
+- Integrating remote sensing data across scales, from drones to satellites
+
+- Using agentic AI to address metadata challenges
+
+- Building AI-ready datasets to address key environmental biology questions
+
+- Developing educational modules for data harmonization and AI
+
+- Co-producing digital twins to explore environmental management scenarios
+
+- Exploring the ethical and responsible use of AI in environmental science
+
+- Translating science into industry applications: balancing intellectual property (IP) and open science
+
+- Team science for the planet: building collaborative teams across disciplines and sectors
+
+- Cultural intelligence: drawing on the collective knowledge and experiences of teams to build greater environmental wisdom
+
+Participants will choose training opportunities that align with their interests and professional goals, gaining knowledge and practical skills they can apply beyond the Summit.
+
+## Put Your Learning into Action
+
+Move beyond learning about emerging technologies to actively applying them. Work alongside scientists, educators, technologists, and practitioners to explore how environmental data science can advance discovery and address real-world environmental challenges.
+
+Topics will be participant-driven and may include:
+
+- Advancing societal resilience to floods and wildfires
+
+- Promoting sustainable natural resource use and more efficient agriculture
+
+- Improving land management decisions through data
+
+- Leveraging AI to inform conservation planning and policy
+
+- Developing innovative approaches to environmental data science education
+
+Participants will have opportunities to **co-develop educational resources, data science workflows, innovative tools and applications, and best practices**. Those interested in advancing the field of EarthTech can also explore pathways for translating open science into new products, platforms, and commercial applications, including contributing to a collaborative paper defining EarthTech and its societal and economic impacts.
+
+## Who Should Attend?
+
+We welcome curious, collaborative individuals from academia, industry, non-profits, and government who are eager to learn, share their expertise, and advance environmental data science.
+
+- **Environmental scientists** seeking to integrate emerging technologies and data science approaches into their research.
+
+- **Educators** interested in developing new approaches to teaching environmental data science and preparing the next generation of scientists.
+
+- **Computer and data scientists** eager to apply their expertise to environmental questions and challenges.
+
+- **Students and early-career researchers** looking to expand their technical skills, explore emerging research areas, and build professional networks.
+
+- **Practitioners and decision-makers** seeking innovative, data-driven approaches to environmental management and problem-solving.
+
+- **Entrepreneurs and innovators** interested in translating environmental data and scientific discoveries into practical tools and applications.
+
+Bringing together a spectrum of ideas, experiences, and expertise will help ensure that scientific and technological innovations are grounded in real-world needs, translate across local to global scales, and empower a workforce ready to tackle the environmental challenges of today and tomorrow.
+
+## Join Us in Innovating for Earth
+
+Build new skills. Explore emerging technologies. Exchange ideas across disciplines and sectors. Make lasting connections. Be part of a growing community working to transform environmental data into scientific discoveries and meaningful solutions.
+
+**Together, we can advance the skills, science, and solutions needed for a more resilient planet.**
+
 Join us for the 2027 [ESIIL](https://esiil.org/) Innovation Summit, a three-day gathering of scientists, educators, technologists, and innovators working to shape the future of environmental data science and advance the emerging field of 'EarthTech.'
 
 EarthTech harnesses big data for actionable synthesis science by building new environmental data-inspired tools, platforms, and commercial applications. Every day we are generating more data about our living planet, from species to ecosystems, across scales of observation from field-based inventories to drone-based imagery to satellite detections. EarthTech drives sustainable use of our natural resources, more efficient agriculture, natural hazard risk management, and many other applications. EarthTech focuses on how we can scale technologies across life’s levels of organization, from genes to entire biomes, to create greater resilience. EarthTech requires collaboration across sectors, including academic, industry, non-profit, and government partners, and aims to help us better understand and manage our planet. 
 
 Realizing this potential requires collaboration across sectors, a workforce equipped to use emerging technologies, and new pathways for translating scientific discoveries into practical tools and solutions.
-
-## Shape the Field. Build Your Skills. Drive Impact.
-
-The Summit brings these opportunities together through **two interconnected goals**:
-
--    Advance and shape the field of EarthTech by defining the space between open science and new environmental data-inspired products, tools, and platforms with commercial applications.
--    Learn how to bring cutting-edge approaches (e.g., data synthesis and AI-driven applications) for impactful environmental data science into your research, classrooms, and organizations.
-
-Whether you are interested in shaping an emerging field, expanding your technical expertise, or translating science into real-world solutions, the Summit offers opportunities to learn, collaborate, and innovate.
 
 <img src="assets/esiil_content/ESIIL summit May 2026-Lauren-Lipuma-104.jpg" width="300">    <img src="assets/esiil_content/board.jpg" width="300">    <img src="assets/esiil_content/handraised.jpg" width="300">    
 
