@@ -5,19 +5,19 @@
 
     📍 University of Colorado Boulder 
 
-    [APPLY HERE](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=G4vtPQ0HKUaC5MCwGfRgV4ST6rBUlGBEpQdj_5_MEzJUNTcwQlFWSDlTVjJWS0xTR0RWRTZUMEQ1QS4u)
-
 
 # Welcome to the 2027 ESIIL Innovation Summit
 ## Innovating for Earth: Skills, Science, and Solutions
 
-How can we harness the power of environmental data and emerging technologies to accelerate scientific discovery, transform education, and develop solutions for a more resilient planet?
+_**How can we harness the power of environmental data and emerging technologies to accelerate scientific discovery, transform education, and develop solutions for a more resilient planet?**_
 
 Join us for the 2027 [ESIIL](esiil.org) Innovation Summit, a three-day gathering of scientists, educators, technologists, and innovators eager to build their environmental data science skills, explore cutting-edge technologies, and collaborate on pressing environmental challenges.
 
 Every day, we generate more data about our living planet, from genes to entire biomes, through field-based inventories, drone-based imagery, satellite observations, and more. Advances in AI, data synthesis, and computational technologies are creating exciting opportunities to transform how we understand and manage our planet. Realizing this potential requires a community equipped with the knowledge, technical skills, and collaborative approaches to turn environmental data into actionable knowledge.
 
 The 2027 Summit brings together expertise across disciplines, sectors, and career stages to explore new frontiers in environmental data science, empower a technology-ready workforce, and bridge the gap between scientific discovery and real-world applications.
+
+[APPLY HERE](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=G4vtPQ0HKUaC5MCwGfRgV4ST6rBUlGBEpQdj_5_MEzJUNTcwQlFWSDlTVjJWS0xTR0RWRTZUMEQ1QS4u)
 
 ## Skills, Science, and Solutions
 
