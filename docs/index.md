@@ -5,6 +5,8 @@
 
     📍 University of Colorado Boulder 
 
+    [APPLY HERE](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=G4vtPQ0HKUaC5MCwGfRgV4ST6rBUlGBEpQdj_5_MEzJUNTcwQlFWSDlTVjJWS0xTR0RWRTZUMEQ1QS4u)
+
 
 # Welcome to the 2027 ESIIL Innovation Summit
 ## Innovating for Earth: Skills, Science, and Solutions
@@ -97,11 +99,7 @@ Build new skills. Explore emerging technologies. Exchange ideas across disciplin
 
 **Together, we can advance the skills, science, and solutions needed for a more resilient planet.**
 
-Join us for the 2027 [ESIIL](https://esiil.org/) Innovation Summit, a three-day gathering of scientists, educators, technologists, and innovators working to shape the future of environmental data science and advance the emerging field of 'EarthTech.'
-
-EarthTech harnesses big data for actionable synthesis science by building new environmental data-inspired tools, platforms, and commercial applications. Every day we are generating more data about our living planet, from species to ecosystems, across scales of observation from field-based inventories to drone-based imagery to satellite detections. EarthTech drives sustainable use of our natural resources, more efficient agriculture, natural hazard risk management, and many other applications. EarthTech focuses on how we can scale technologies across life’s levels of organization, from genes to entire biomes, to create greater resilience. EarthTech requires collaboration across sectors, including academic, industry, non-profit, and government partners, and aims to help us better understand and manage our planet. 
-
-Realizing this potential requires collaboration across sectors, a workforce equipped to use emerging technologies, and new pathways for translating scientific discoveries into practical tools and solutions.
+[APPLY HERE](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=G4vtPQ0HKUaC5MCwGfRgV4ST6rBUlGBEpQdj_5_MEzJUNTcwQlFWSDlTVjJWS0xTR0RWRTZUMEQ1QS4u)
 
 <img src="assets/esiil_content/ESIIL summit May 2026-Lauren-Lipuma-104.jpg" width="300">    <img src="assets/esiil_content/board.jpg" width="300">    <img src="assets/esiil_content/handraised.jpg" width="300">    
 
