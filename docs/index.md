@@ -11,7 +11,7 @@
 
 _**How can we harness the power of environmental data and emerging technologies to accelerate scientific discovery, transform education, and develop solutions for a more resilient planet?**_
 
-Join us for the 2027 [ESIIL](esiil.org) Innovation Summit, a three-day gathering of scientists, educators, technologists, and innovators eager to build their environmental data science skills, explore cutting-edge technologies, and collaborate on pressing environmental challenges.
+Join us for the 2027 [ESIIL](https://esiil.org/) Innovation Summit, a three-day gathering of scientists, educators, technologists, and innovators eager to build their environmental data science skills, explore cutting-edge technologies, and collaborate on pressing environmental challenges.
 
 Every day we are generating more data about our living planet, from species to ecosystems, across scales of observation from field-based inventories to drone-based imagery to satellite detections. Advances in AI, data synthesis, and computational technologies are creating exciting opportunities for how we can scale technologies across life’s levels of organization, from genes to entire biomes, to create greater resilience. Realizing this potential requires a community equipped with the knowledge, technical skills, and collaborative approaches to turn environmental data into actionable knowledge.
 
