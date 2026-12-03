@@ -73,7 +73,7 @@ Topics will be participant-driven and may include:
 
 Participants will have opportunities to **co-develop educational resources, data science workflows, innovative tools and applications, and best practices**. Those interested in advancing the field of EarthTech can also explore pathways for translating open science into new products, platforms, and commercial applications, including contributing to a collaborative paper defining EarthTech and its societal and economic impacts.
 
-<img src="assets/esiil_content/hands.jpg" width="800">
+<img src="assets/hands.jpg" width="800">
 
 ## Who Should Attend?
 
