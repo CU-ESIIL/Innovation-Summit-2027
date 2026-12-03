@@ -13,7 +13,7 @@ _**How can we harness the power of environmental data and emerging technologies 
 
 Join us for the 2027 [ESIIL](esiil.org) Innovation Summit, a three-day gathering of scientists, educators, technologists, and innovators eager to build their environmental data science skills, explore cutting-edge technologies, and collaborate on pressing environmental challenges.
 
-Every day, we generate more data about our living planet, from genes to entire biomes, through field-based inventories, drone-based imagery, satellite observations, and more. Advances in AI, data synthesis, and computational technologies are creating exciting opportunities to transform how we understand and manage our planet. Realizing this potential requires a community equipped with the knowledge, technical skills, and collaborative approaches to turn environmental data into actionable knowledge.
+Every day we are generating more data about our living planet, from species to ecosystems, across scales of observation from field-based inventories to drone-based imagery to satellite detections. Advances in AI, data synthesis, and computational technologies are creating exciting opportunities for how we can scale technologies across life’s levels of organization, from genes to entire biomes, to create greater resilience. Realizing this potential requires a community equipped with the knowledge, technical skills, and collaborative approaches to turn environmental data into actionable knowledge.
 
 The 2027 Summit brings together expertise across disciplines, sectors, and career stages to explore new frontiers in environmental data science, empower a technology-ready workforce, and bridge the gap between scientific discovery and real-world applications.
 
