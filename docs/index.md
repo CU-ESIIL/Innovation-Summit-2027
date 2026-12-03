@@ -1,4 +1,4 @@
-![header](assets/esiil_content/2027header.png)
+![header](assets/2027header.png)
 
 
     🗓️ May 5-7, 2027
