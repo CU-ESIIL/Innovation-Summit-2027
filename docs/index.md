@@ -1,4 +1,4 @@
-![header](assets/esiil_content/2027header_new.png)
+![header](assets/esiil_content/2027header.png)
 
 
     🗓️ May 5-7, 2027
@@ -72,6 +72,8 @@ Topics will be participant-driven and may include:
 - Developing innovative approaches to environmental data science education
 
 Participants will have opportunities to **co-develop educational resources, data science workflows, innovative tools and applications, and best practices**. Those interested in advancing the field of EarthTech can also explore pathways for translating open science into new products, platforms, and commercial applications, including contributing to a collaborative paper defining EarthTech and its societal and economic impacts.
+
+<img src="assets/esiil_content/hands.jpg" width="800">
 
 ## Who Should Attend?
 
