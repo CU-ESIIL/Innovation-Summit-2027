@@ -23,14 +23,9 @@ The 2027 Summit brings together expertise across disciplines, sectors, and caree
 
 Through hands-on training, collaborative learning, and cross-sector engagement, participants will have opportunities to:
 
-<div class="grid cards" markdown>
-
-:material-database:{ .feature-ico } **Skills:** **Expand your environmental data science toolkit.** Build expertise in cutting-edge approaches, including AI, data synthesis, and emerging computational technologies. Gain practical experience with tools and methods you can bring back to your research, classrooms, and organizations.
-
-:material-database:{ .feature-ico } **Science:**  **Accelerate discovery through collaboration.** Connect with experts across disciplines and sectors, explore innovative research approaches, and harness the growing wealth of environmental data to better understand our planet.
-
-:material-database:{ .feature-ico } **Solutions:** **Translate knowledge into action.** Explore how environmental data science can inform decision-making and inspire the development of new tools, platforms, products, and applications that address environmental challenges. Help shape emerging opportunities in EarthTech—the intersection of environmental data, scientific          discovery, and technological innovation.
-</div>
+| Skills  | Science | Solutions |
+| ------------- | ------------- | ------------- |
+| **Expand your environmental data science toolkit.** Build expertise in cutting-edge approaches, including AI, data synthesis, and emerging computational technologies. Gain practical experience with tools and methods you can bring back to your research, classrooms, and organizations.  | **Accelerate discovery through collaboration.** Connect with experts across disciplines and sectors, explore innovative research approaches, and harness the growing wealth of environmental data to better understand our planet.  | **Translate knowledge into action.** Explore how environmental data science can inform decision-making and inspire the development of new tools, platforms, products, and applications that address environmental challenges. Help shape emerging opportunities in EarthTech—the intersection of environmental data, scientific          discovery, and technological innovation.  |
 
 Whether you are looking to expand your technical skills, transform your teaching, advance your research, or translate scientific discoveries into practical solutions, the Summit offers opportunities to pursue your interests while learning from a broad community of experts.
 
@@ -105,24 +100,6 @@ Build new skills. Explore emerging technologies. Exchange ideas across disciplin
 [APPLY HERE](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=G4vtPQ0HKUaC5MCwGfRgV4ST6rBUlGBEpQdj_5_MEzJUNTcwQlFWSDlTVjJWS0xTR0RWRTZUMEQ1QS4u)
 
 <img src="assets/esiil_content/ESIIL summit May 2026-Lauren-Lipuma-104.jpg" width="300">    <img src="assets/esiil_content/board.jpg" width="300">    <img src="assets/esiil_content/handraised.jpg" width="300">    
-
-## Summit Features
-
-<div class="grid cards" markdown>
-
--   :material-database:{ .feature-ico } **Big Data & Cyberinfrastructure**  
-    Access cutting-edge AI and data analysis tools to explore sustainability solutions.
-
--   :material-account-group:{ .feature-ico } **Collaborative “Unconference”**  
-    Flexible, participant-driven sessions where attendees shape their own experience, collaborate on inspiring projects, and foster innovation.
-
--   :material-laptop:{ .feature-ico } **Hands-On Learning & Strategy**  
-    Workshops and discussions to leverage AI tools for developing sustainability solutions.
-    
--   :material-scale-balance:{ .feature-ico } **Team Science & Ethical Open Science**  
-    Deepen your understanding of team science, ethical practice, and leadership in environmental data science.
-</div>
-
 
 ## What to Expect at the Summit
 The Summit will take the form of an **‘unconference’**, a flexible and interactive event designed to foster **collaboration and innovation**. Attendees are encouraged to participate in discussions, workgroups, and brainstorming sessions centered around the themes that interest them most. The format encourages **co-creation** of solutions, with ample opportunities for spontaneous interactions and cross-disciplinary teamwork.
