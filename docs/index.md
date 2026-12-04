@@ -1,4 +1,4 @@
-![header](assets/esiil_content/2027headernew.png)
+![header](assets/2027header1.png)
 
 
     🗓️ May 5-7, 2027
@@ -7,7 +7,7 @@
 
 
 # Welcome to the 2027 ESIIL Innovation Summit
-## Innovating for Earth: Science, Skills, and Solutions
+## Innovating for Earth: Linking Environmental Data Science, Analytics Skills, and Tech Solutions
 
 _**How can we harness the power of environmental data and emerging technologies to accelerate scientific discovery, transform education, and develop solutions for a more resilient planet?**_
 
@@ -17,10 +17,9 @@ Every day we are generating more data about our living planet, from species to e
 
 The 2027 Summit brings together expertise across disciplines, sectors, and career stages to explore new frontiers in environmental data science, empower a technology-ready workforce, and bridge the gap between scientific discovery and real-world applications.
 
-
 ## [APPLY HERE](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=G4vtPQ0HKUaC5MCwGfRgV4ST6rBUlGBEpQdj_5_MEzJUNTcwQlFWSDlTVjJWS0xTR0RWRTZUMEQ1QS4u)
 
-## Skills, Science, and Solutions
+## Environmental Data Science, Skills, and Solutions
 
 Through hands-on training, collaborative learning, and cross-sector engagement, participants will have opportunities to:
 
@@ -56,7 +55,7 @@ Leverage ESIIL’s expertise in environmental data science, team science, and cy
 
 Participants will choose training opportunities that align with their interests and professional goals, gaining knowledge and practical skills they can apply beyond the Summit.
 
-## Put Your Learning into Action
+## Put Your Learning into New Technologies and Action
 
 Move beyond learning about emerging technologies to actively applying them. Work alongside scientists, educators, technologists, and practitioners to explore how environmental data science can advance discovery and address real-world environmental challenges.
 
@@ -82,6 +81,8 @@ We welcome curious, collaborative individuals from academia, industry, non-profi
 
 - **Environmental scientists** seeking to integrate emerging technologies and data science approaches into their research.
 
+- **Entrepreneurs and innovators** interested in translating environmental data and scientific discoveries into practical tools and applications.
+
 - **Educators** interested in developing new approaches to teaching environmental data science and preparing the next generation of scientists.
 
 - **Computer and data scientists** eager to apply their expertise to environmental questions and challenges.
@@ -89,8 +90,6 @@ We welcome curious, collaborative individuals from academia, industry, non-profi
 - **Students and early-career researchers** looking to expand their technical skills, explore emerging research areas, and build professional networks.
 
 - **Practitioners and decision-makers** seeking innovative, data-driven approaches to environmental management and problem-solving.
-
-- **Entrepreneurs and innovators** interested in translating environmental data and scientific discoveries into practical tools and applications.
 
 Bringing together a spectrum of ideas, experiences, and expertise will help ensure that scientific and technological innovations are grounded in real-world needs, translate across local to global scales, and empower a workforce ready to tackle the environmental challenges of today and tomorrow.
 
