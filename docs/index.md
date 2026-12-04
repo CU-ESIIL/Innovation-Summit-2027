@@ -7,15 +7,16 @@
 
 
 # Welcome to the 2027 ESIIL Innovation Summit
-## Innovating for Earth: Skills, Science, and Solutions
+## Innovating for Earth: Science, Skills, and Solutions
 
 _**How can we harness the power of environmental data and emerging technologies to accelerate scientific discovery, transform education, and develop solutions for a more resilient planet?**_
 
-Join us for the 2027 [ESIIL](https://esiil.org/) Innovation Summit, a three-day gathering of scientists, educators, technologists, and innovators eager to build their environmental data science skills, explore cutting-edge technologies, and collaborate on pressing environmental challenges.
+Join us for the 2027 [ESIIL](https://esiil.org/) Innovation Summit, a three-day gathering of scientists, educators, technologists, and innovators eager to collaborate on pressing environmental challenges, build their environmental data science skills, and explore cutting-edge technologies.
 
-Every day we are generating more data about our living planet, from species to ecosystems, across scales of observation from field-based inventories to drone-based imagery to satellite detections. Advances in AI, data synthesis, and computational technologies are creating exciting opportunities for how we can scale technologies across life’s levels of organization, from genes to entire biomes, to create greater resilience. Realizing this potential requires a community equipped with the knowledge, technical skills, and collaborative approaches to turn environmental data into actionable knowledge.
+Every day we are generating more data about our living planet, from species to ecosystems, across scales of observation from field-based inventories to drone-based imagery to satellite detections. Advances in AI, data synthesis, and computational technologies are creating exciting opportunities to scale technologies across life’s levels of organization, from genes to entire biomes, to create greater resilience. Realizing this potential requires a community equipped with the knowledge, technical skills, and collaborative approaches to turn environmental data into actionable knowledge.
 
 The 2027 Summit brings together expertise across disciplines, sectors, and career stages to explore new frontiers in environmental data science, empower a technology-ready workforce, and bridge the gap between scientific discovery and real-world applications.
+
 
 ## [APPLY HERE](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=G4vtPQ0HKUaC5MCwGfRgV4ST6rBUlGBEpQdj_5_MEzJUNTcwQlFWSDlTVjJWS0xTR0RWRTZUMEQ1QS4u)
 
@@ -25,7 +26,7 @@ Through hands-on training, collaborative learning, and cross-sector engagement, 
 
 | Skills  | Science | Solutions |
 | ------------- | ------------- | ------------- |
-| **Expand your environmental data science toolkit.** Build expertise in cutting-edge approaches, including AI, data synthesis, and emerging computational technologies. Gain practical experience with tools and methods you can bring back to your research, classrooms, and organizations.  | **Accelerate discovery through collaboration.** Connect with experts across disciplines and sectors, explore innovative research approaches, and harness the growing wealth of environmental data to better understand our planet.  | **Translate knowledge into action.** Explore how environmental data science can inform decision-making and inspire the development of new tools, platforms, products, and applications that address environmental challenges. Help shape emerging opportunities in EarthTech—the intersection of environmental data, scientific          discovery, and technological innovation.  |
+| **Accelerate discovery through collaboration.** Connect with experts across disciplines and sectors, explore innovative research approaches, and harness the growing wealth of environmental data to better understand our planet. | **Expand your environmental data science toolkit.** Build expertise in cutting-edge approaches, including AI, data synthesis, and emerging computational technologies. Gain practical experience with tools and methods you can bring back to your research, classrooms, and organizations. | **Translate knowledge into action.** Explore how environmental data science can inform decision-making and inspire the development of new tools, platforms, products, and applications that address environmental challenges. Help shape emerging opportunities in EarthTech—the intersection of environmental data, scientific discovery, and technological innovation.  |
 
 Whether you are looking to expand your technical skills, transform your teaching, advance your research, or translate scientific discoveries into practical solutions, the Summit offers opportunities to pursue your interests while learning from a broad community of experts.
 
@@ -71,7 +72,7 @@ Topics will be participant-driven and may include:
 
 - Developing innovative approaches to environmental data science education
 
-Participants will have opportunities to **co-develop educational resources, data science workflows, innovative tools and applications, and best practices**. Those interested in advancing the field of EarthTech can also explore pathways for translating open science into new products, platforms, and commercial applications, including contributing to a collaborative paper defining EarthTech and its societal and economic impacts.
+Participants will have opportunities to co-develop educational resources, data science workflows, innovative tools and applications, and best practices, as well as explore pathways for translating open science into new products, platforms, and commercial applications.
 
 <img src="assets/hands.jpg" width="800">
 
@@ -97,7 +98,7 @@ Bringing together a spectrum of ideas, experiences, and expertise will help ensu
 
 Build new skills. Explore emerging technologies. Exchange ideas across disciplines and sectors. Make lasting connections. Be part of a growing community working to transform environmental data into scientific discoveries and meaningful solutions.
 
-**Together, we can advance the skills, science, and solutions needed for a more resilient planet.**
+**Together, we can advance the science, skills, and solutions needed for a more resilient planet.**
 
 [APPLY HERE](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=G4vtPQ0HKUaC5MCwGfRgV4ST6rBUlGBEpQdj_5_MEzJUNTcwQlFWSDlTVjJWS0xTR0RWRTZUMEQ1QS4u)
 
