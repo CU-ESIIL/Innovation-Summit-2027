@@ -23,8 +23,4 @@ See "Science Jam" tab for example questions for each topic.
 Coming soon!
 
 
-## Leadership Program Invitees:
-
-Date/Time TBD - Leadership Program Launch 
-
 Monday, May 11, 1-4 pm MT - Leadership Program (in person)
