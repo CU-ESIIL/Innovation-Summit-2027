@@ -1,5 +1,5 @@
 # Reading List
-Here is a list of suggested articles to read as you start to explore ideas within EarthTech.
+Here is a list of suggested articles to read as you start to explore ideas.
 
 # Recommended
 
